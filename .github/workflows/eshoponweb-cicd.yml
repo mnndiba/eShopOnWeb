@@ -9,7 +9,7 @@ env:
   LOCATION: francesouth
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: 29a50daf-a6f6-41a0-9093-1374eae9b3e1
-  WEBAPP-NAME:  devops-webapp-francesouth-3065329077
+  WEBAPP-NAME: devops-webapp-francesouth-3065329077
 
 jobs:
   #Build, test and publish .net web project in repository
