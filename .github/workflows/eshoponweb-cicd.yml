@@ -5,11 +5,11 @@ on: workflow_dispatch
 
 #Environment variables https://docs.github.com/en/actions/learn-github-actions/environment-variables
 env:
-  RESOURCE-GROUP: rg-eshoponweb-francecentral
-  LOCATION: francecentral
+  RESOURCE-GROUP: rg-eshoponweb-westus2
+  LOCATION: westus2
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: 29a50daf-a6f6-41a0-9093-1374eae9b3e1
-  WEBAPP-NAME:  devops-webapp-francecentral-2699429840
+  WEBAPP-NAME:  devops-webapp-westus2-173493848
 
 jobs:
   #Build, test and publish .net web project in repository
